@@ -1,4 +1,4 @@
-# Story Explainer 📖
+# Clarity Engine 📖
 
 Paste a website link, any text, or upload a **PDF/TXT** → get it explained like a simple story in **English**, **हिंदी**, or **Hinglish**.
 
